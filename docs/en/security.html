@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security and privacy · LIONVEX 365</title>
+<meta name="description" content="What data LIONVEX 365 reads, where it keeps it, when it uses the network and how it protects the computer.">
+<meta name="author" content="Mirco Morelli">
+<meta name="theme-color" content="#07110d">
+<link rel="canonical" href="https://mircolion90.github.io/LIONVEX-365-Showcase/en/security.html">
+<link rel="alternate" hreflang="it" href="https://mircolion90.github.io/LIONVEX-365-Showcase/it/sicurezza.html">
+<link rel="alternate" hreflang="en" href="https://mircolion90.github.io/LIONVEX-365-Showcase/en/security.html">
+<link rel="alternate" hreflang="es" href="https://mircolion90.github.io/LIONVEX-365-Showcase/es/seguridad.html">
+<link rel="alternate" hreflang="fr" href="https://mircolion90.github.io/LIONVEX-365-Showcase/fr/securite.html">
+<link rel="alternate" hreflang="de" href="https://mircolion90.github.io/LIONVEX-365-Showcase/de/sicherheit.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LIONVEX 365">
+<meta property="og:title" content="Security and privacy · LIONVEX 365">
+<meta property="og:description" content="What data LIONVEX 365 reads, where it keeps it, when it uses the network and how it protects the computer.">
+<meta property="og:image" content="https://mircolion90.github.io/LIONVEX-365-Showcase/img/anteprima-social.png">
+<meta property="og:url" content="https://mircolion90.github.io/LIONVEX-365-Showcase/en/security.html">
+<link rel="icon" href="../img/icona-64.png">
+<link rel="stylesheet" href="../stile.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Skip to content</a>
+<header class="testata">
+<a class="marchio" href="index.html"><img src="../img/lionvex365.svg" width="128" height="58" alt="LIONVEX 365"></a>
+<div class="cerca"><input id="cerca" type="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" data-nulla="No results"><div id="esiti" hidden></div></div>
+<label class="lingua"><span>Language</span><select id="lingua"><option value="../it/sicurezza.html">Italiano</option><option value="../en/security.html" selected>English</option><option value="../es/seguridad.html">Español</option><option value="../fr/securite.html">Français</option><option value="../de/sicherheit.html">Deutsch</option></select></label>
+</header>
+<div class="corpo">
+<details class="menu" open><summary>Contents</summary><nav aria-label="Contents"><ul><li><a href="index.html">Manual</a></li><li><a href="installation.html">Installation and first steps</a></li><li><a href="digital-twin.html">Digital Twin</a></li><li><a href="modules.html">The other 3D modules</a></li><li><a href="program.html">The Windows features</a></li><li><a href="security.html" aria-current="page">Security and privacy</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="faq.html">Frequently asked questions</a></li><li><a href="video.html">Video</a></li></ul></nav></details>
+<main id="contenuto">
+<p class="sopra">LIONVEX 365 · Version 5.8.0</p>
+<h1>Security and privacy</h1>
+
+<details class="indice"><summary>On this page</summary><ul><li><a href="#in-short">In short</a></li><li><a href="#what-it-reads">What it reads</a></li><li><a href="#where-the-data-is">Where the data is</a></li><li><a href="#when-it-uses-the-network">When it uses the network</a></li><li><a href="#administrator-permissions">Administrator permissions</a></li><li><a href="#the-fan-driver">The fan driver</a></li><li><a href="#before-sharing-anything">Before sharing anything</a></li><li><a href="#what-it-is-not">What it is not</a></li></ul></details>
+<h2 id="in-short">In short<a class="ancora" href="#in-short" aria-label="#">#</a></h2>
+<ul><li>No telemetry, no account, no LIONVEX 365 servers.</li><li>It is offline when first opened.</li><li>Every change goes through a preview and a confirmation.</li><li>Defender, the firewall and Windows services stay as they are.</li></ul>
+<h2 id="what-it-reads">What it reads<a class="ancora" href="#what-it-reads" aria-label="#">#</a></h2>
+<p>Components, load, sensors, the Windows log, installed programs, drive space, network status. It uses them to show you the PC, and they stay on the PC. The 3D modules do not read serial numbers.</p>
+<h2 id="where-the-data-is">Where the data is<a class="ancora" href="#where-the-data-is" aria-label="#">#</a></h2>
+<div class="tabella"><table><thead><tr><th scope="col">Content</th><th scope="col">Folder</th></tr></thead><tbody><tr><td>Settings and logs</td><td><code>%LOCALAPPDATA%\LionSystemConsole</code></td></tr><tr><td>Data of the 3D modules</td><td><code>%LOCALAPPDATA%\LionSystemConsole\moduli</code></td></tr><tr><td>Backups</td><td><code>Documents\LionSystemConsole-V5-Backups</code></td></tr><tr><td>Reports</td><td><code>Documents\LionSystemConsole-Reports</code></td></tr></tbody></table></div>
+<p>“Lion System Console” is the original technical name, kept in the folders for compatibility.</p>
+<h2 id="when-it-uses-the-network">When it uses the network<a class="ancora" href="#when-it-uses-the-network" aria-label="#">#</a></h2>
+<p>Only if you leave offline mode and accept the individual feature. Before giving consent you read the destination, who runs it and what data it receives. The log under “Network and mode” lists recent requests. For example, driver search goes through Windows Update, so Microsoft receives the list of devices, as in every Windows search.</p>
+<p>The Network Twin map looks for devices on the home network. This search respects offline mode too.</p>
+<h2 id="administrator-permissions">Administrator permissions<a class="ancora" href="#administrator-permissions" aria-label="#">#</a></h2>
+<p>Normal use does not need them. Windows asks for them to install, to create restore points, to repair system files and for the fans. The confirmation window must show LIONVEX 365 or Microsoft's “Windows PowerShell”. If you read another name, answer No.</p>
+<h2 id="the-fan-driver">The fan driver<a class="ancora" href="#the-fan-driver" aria-label="#">#</a></h2>
+<p>It is optional and by another author. A driver works at a deep level of Windows: install it only if you want to control the fans. You can remove it from the “Fans” page or during uninstallation.</p>
+<h2 id="before-sharing-anything">Before sharing anything<a class="ancora" href="#before-sharing-anything" aria-label="#">#</a></h2>
+<p>Reports and screenshots may contain program names, paths and addresses. Read them again and cover what is personal, especially before attaching them to a public issue.</p>
+<h2 id="what-it-is-not">What it is not<a class="ancora" href="#what-it-is-not" aria-label="#">#</a></h2>
+<p>LIONVEX 365 is not an antivirus, does not replace backups of your documents and, like any program, may contain errors. If you find a security problem write to <a href="mailto:mircomorelli862@gmail.com">mircomorelli862@gmail.com</a> instead of opening a public issue.</p>
+<nav class="vicini"><a class="prima" href="program.html"><span>Previous</span>The Windows features</a><a class="dopo" href="troubleshooting.html"><span>Next</span>Troubleshooting</a></nav>
+</main>
+</div>
+<footer>
+<p><a href="https://github.com/mircolion90/LIONVEX-365-Showcase/issues/new/choose">Report a problem</a> · <a href="mailto:mircomorelli862@gmail.com">Write to the author</a> · <a href="https://github.com/mircolion90/LIONVEX-365-Showcase">GitHub</a></p>
+<p>LIONVEX 365 · © 2026 Mirco Morelli. All rights reserved. This page uses no cookies and no analytics.</p>
+</footer>
+<script src="cerca.js" defer></script>
+<script src="../manuale.js" defer></script>
+</body>
+</html>

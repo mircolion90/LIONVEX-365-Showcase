@@ -1,0 +1,74 @@
+name: Errore di traduzione · Translation error
+description: Una frase sbagliata, poco naturale o rimasta in un'altra lingua. · A wrong or unnatural phrase, or one left in another language.
+title: "[Traduzione] "
+labels: ["traduzione"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **Questa segnalazione sarà pubblica.** Non inserire dati personali, password, indirizzi IP o numeri di serie, e non allegare registri o rapporti con informazioni riservate.
+        >
+        > **This issue will be public.** Do not include personal data, passwords, IP addresses or serial numbers, and do not attach logs or reports containing confidential information.
+  - type: dropdown
+    id: lingua
+    attributes:
+      label: Lingua · Language
+      options:
+        - Italiano
+        - English
+        - Español
+        - Français
+        - Deutsch
+        - Português (Portugal)
+        - Português (Brasil)
+        - Polski
+        - Română
+        - Nederlands
+        - Türkçe
+        - Українська
+        - Русский
+        - 日本語
+        - 简体中文
+        - 한국어
+        - العربية
+    validations:
+      required: true
+  - type: dropdown
+    id: dove
+    attributes:
+      label: Dove si trova · Where it is
+      options:
+        - Programma · Program
+        - PC Passport (PDF)
+        - Installer
+        - Manuale online · Online manual
+        - Sottotitoli del video · Video subtitles
+    validations:
+      required: true
+  - type: textarea
+    id: sbagliata
+    attributes:
+      label: Frase attuale e pagina · Current phrase and page
+    validations:
+      required: true
+  - type: textarea
+    id: giusta
+    attributes:
+      label: Come dovrebbe essere · How it should be
+    validations:
+      required: true
+  - type: dropdown
+    id: madrelingua
+    attributes:
+      label: È la tua lingua madre? · Is it your native language?
+      options:
+        - Sì · Yes
+        - "No"
+  - type: checkboxes
+    id: riservatezza
+    attributes:
+      label: Riservatezza · Privacy
+      options:
+        - label: Ho controllato testo e immagini. Non contengono dati personali, password o registri con informazioni riservate. · I have checked text and images. They contain no personal data, passwords or logs with confidential information.
+          required: true

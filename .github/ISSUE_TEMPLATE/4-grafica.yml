@@ -1,0 +1,74 @@
+name: Problema grafico · Graphics problem
+description: Testi tagliati, colori illeggibili, scena 3D sbagliata o a scatti. · Clipped text, unreadable colours, wrong or jerky 3D scene.
+title: "[Grafica] "
+labels: ["grafica"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **Questa segnalazione sarà pubblica.** Non inserire dati personali, password, indirizzi IP o numeri di serie, e non allegare registri o rapporti con informazioni riservate.
+        >
+        > **This issue will be public.** Do not include personal data, passwords, IP addresses or serial numbers, and do not attach logs or reports containing confidential information.
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di LIONVEX 365 · LIONVEX 365 version
+      description: In basso a destra nella finestra. · Bottom right of the window.
+      placeholder: 5.8.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versione di Windows · Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: pagina
+    attributes:
+      label: Pagina o modulo · Page or module
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Che cosa si vede · What you see
+      options:
+        - Testo tagliato o sovrapposto · Clipped or overlapping text
+        - Colori o contrasto · Colours or contrast
+        - Modello 3D sbagliato · Wrong 3D model
+        - Animazione a scatti · Jerky animation
+        - Finestra vuota o nera · Empty or black window
+        - Altro · Other
+    validations:
+      required: true
+  - type: input
+    id: schermo
+    attributes:
+      label: Schermo e scala di Windows · Screen and Windows scale
+      placeholder: 1920 × 1080, 125%
+    validations:
+      required: true
+  - type: input
+    id: grafica
+    attributes:
+      label: Scheda grafica · Graphics card
+      placeholder: Intel UHD 620, GeForce RTX 3060…
+    validations:
+      required: true
+  - type: textarea
+    id: immagine
+    attributes:
+      label: Descrizione e schermata · Description and screenshot
+      description: Trascina qui l'immagine, dopo aver coperto nomi, percorsi e indirizzi. · Drag the image here, after covering names, paths and addresses.
+    validations:
+      required: true
+  - type: checkboxes
+    id: riservatezza
+    attributes:
+      label: Riservatezza · Privacy
+      options:
+        - label: Ho controllato testo e immagini. Non contengono dati personali, password o registri con informazioni riservate. · I have checked text and images. They contain no personal data, passwords or logs with confidential information.
+          required: true

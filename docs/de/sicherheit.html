@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sicherheit und Datenschutz · LIONVEX 365</title>
+<meta name="description" content="Welche Daten LIONVEX 365 liest, wo es sie speichert, wann es das Netz nutzt und wie es den Computer schützt.">
+<meta name="author" content="Mirco Morelli">
+<meta name="theme-color" content="#07110d">
+<link rel="canonical" href="https://mircolion90.github.io/LIONVEX-365-Showcase/de/sicherheit.html">
+<link rel="alternate" hreflang="it" href="https://mircolion90.github.io/LIONVEX-365-Showcase/it/sicurezza.html">
+<link rel="alternate" hreflang="en" href="https://mircolion90.github.io/LIONVEX-365-Showcase/en/security.html">
+<link rel="alternate" hreflang="es" href="https://mircolion90.github.io/LIONVEX-365-Showcase/es/seguridad.html">
+<link rel="alternate" hreflang="fr" href="https://mircolion90.github.io/LIONVEX-365-Showcase/fr/securite.html">
+<link rel="alternate" hreflang="de" href="https://mircolion90.github.io/LIONVEX-365-Showcase/de/sicherheit.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LIONVEX 365">
+<meta property="og:title" content="Sicherheit und Datenschutz · LIONVEX 365">
+<meta property="og:description" content="Welche Daten LIONVEX 365 liest, wo es sie speichert, wann es das Netz nutzt und wie es den Computer schützt.">
+<meta property="og:image" content="https://mircolion90.github.io/LIONVEX-365-Showcase/img/anteprima-social.png">
+<meta property="og:url" content="https://mircolion90.github.io/LIONVEX-365-Showcase/de/sicherheit.html">
+<link rel="icon" href="../img/icona-64.png">
+<link rel="stylesheet" href="../stile.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Zum Inhalt</a>
+<header class="testata">
+<a class="marchio" href="index.html"><img src="../img/lionvex365.svg" width="128" height="58" alt="LIONVEX 365"></a>
+<div class="cerca"><input id="cerca" type="search" placeholder="Im Handbuch suchen" aria-label="Im Handbuch suchen" autocomplete="off" data-nulla="Keine Treffer"><div id="esiti" hidden></div></div>
+<label class="lingua"><span>Sprache</span><select id="lingua"><option value="../it/sicurezza.html">Italiano</option><option value="../en/security.html">English</option><option value="../es/seguridad.html">Español</option><option value="../fr/securite.html">Français</option><option value="../de/sicherheit.html" selected>Deutsch</option></select></label>
+</header>
+<div class="corpo">
+<details class="menu" open><summary>Inhalt</summary><nav aria-label="Inhalt"><ul><li><a href="index.html">Handbuch</a></li><li><a href="installation.html">Installation und erste Schritte</a></li><li><a href="digital-twin.html">Digital Twin</a></li><li><a href="module.html">Die anderen 3D-Module</a></li><li><a href="programm.html">Die Windows-Funktionen</a></li><li><a href="sicherheit.html" aria-current="page">Sicherheit und Datenschutz</a></li><li><a href="probleme.html">Problemlösung</a></li><li><a href="fragen.html">Häufige Fragen</a></li><li><a href="video.html">Video</a></li></ul></nav></details>
+<main id="contenuto">
+<p class="sopra">LIONVEX 365 · Version 5.8.0</p>
+<h1>Sicherheit und Datenschutz</h1>
+<p class="bozza">Vorläufige Übersetzung, Durchsicht durch Muttersprachler steht noch aus.</p>
+<details class="indice"><summary>Auf dieser Seite</summary><ul><li><a href="#kurz-gesagt">Kurz gesagt</a></li><li><a href="#was-es-liest">Was es liest</a></li><li><a href="#wo-die-daten-liegen">Wo die Daten liegen</a></li><li><a href="#wann-es-das-netz-nutzt">Wann es das Netz nutzt</a></li><li><a href="#administratorrechte">Administratorrechte</a></li><li><a href="#der-luftertreiber">Der Lüftertreiber</a></li><li><a href="#bevor-sie-etwas-weitergeben">Bevor Sie etwas weitergeben</a></li><li><a href="#was-es-nicht-ist">Was es nicht ist</a></li></ul></details>
+<h2 id="kurz-gesagt">Kurz gesagt<a class="ancora" href="#kurz-gesagt" aria-label="#">#</a></h2>
+<ul><li>Keine Telemetrie, kein Konto, keine Server von LIONVEX 365.</li><li>Beim ersten Öffnen ist es offline.</li><li>Jede Änderung geht durch eine Vorschau und eine Bestätigung.</li><li>Defender, Firewall und Windows-Dienste bleiben, wie sie sind.</li></ul>
+<h2 id="was-es-liest">Was es liest<a class="ancora" href="#was-es-liest" aria-label="#">#</a></h2>
+<p>Komponenten, Last, Sensoren, Windows-Protokoll, installierte Programme, Speicherplatz, Netzwerkstatus. Das dient dazu, Ihnen den PC zu zeigen, und bleibt auf dem PC. Die 3D-Module lesen keine Seriennummern.</p>
+<h2 id="wo-die-daten-liegen">Wo die Daten liegen<a class="ancora" href="#wo-die-daten-liegen" aria-label="#">#</a></h2>
+<div class="tabella"><table><thead><tr><th scope="col">Inhalt</th><th scope="col">Ordner</th></tr></thead><tbody><tr><td>Einstellungen und Protokolle</td><td><code>%LOCALAPPDATA%\LionSystemConsole</code></td></tr><tr><td>Daten der 3D-Module</td><td><code>%LOCALAPPDATA%\LionSystemConsole\moduli</code></td></tr><tr><td>Sicherungen</td><td><code>Dokumente\LionSystemConsole-V5-Backups</code></td></tr><tr><td>Berichte</td><td><code>Dokumente\LionSystemConsole-Reports</code></td></tr></tbody></table></div>
+<p>„Lion System Console“ ist der ursprüngliche technische Name, der aus Gründen der Kompatibilität in den Ordnern geblieben ist.</p>
+<h2 id="wann-es-das-netz-nutzt">Wann es das Netz nutzt<a class="ancora" href="#wann-es-das-netz-nutzt" aria-label="#">#</a></h2>
+<p>Nur wenn Sie den Offlinemodus verlassen und der einzelnen Funktion zustimmen. Vorher lesen Sie das Ziel, wer es betreibt und welche Daten es erhält. Das Protokoll unter „Netzwerk und Modus“ listet die letzten Anfragen auf. Die Treibersuche läuft zum Beispiel über Windows Update; Microsoft erhält also die Geräteliste, wie bei jeder Suche von Windows.</p>
+<p>Die Karte von Network Twin sucht Geräte im Heimnetz. Auch diese Suche beachtet den Offlinemodus.</p>
+<h2 id="administratorrechte">Administratorrechte<a class="ancora" href="#administratorrechte" aria-label="#">#</a></h2>
+<p>Der normale Gebrauch braucht sie nicht. Windows fragt danach beim Installieren, beim Erstellen von Wiederherstellungspunkten, beim Reparieren von Systemdateien und für die Lüfter. Im Bestätigungsfenster muss LIONVEX 365 oder „Windows PowerShell“ von Microsoft stehen. Lesen Sie einen anderen Namen, antworten Sie mit Nein.</p>
+<h2 id="der-luftertreiber">Der Lüftertreiber<a class="ancora" href="#der-luftertreiber" aria-label="#">#</a></h2>
+<p>Er ist optional und stammt von einem anderen Autor. Ein Treiber arbeitet auf einer tiefen Ebene von Windows: Installieren Sie ihn nur, wenn Sie die Lüfter steuern möchten. Entfernen lässt er sich auf der Seite „Lüfter“ oder bei der Deinstallation.</p>
+<h2 id="bevor-sie-etwas-weitergeben">Bevor Sie etwas weitergeben<a class="ancora" href="#bevor-sie-etwas-weitergeben" aria-label="#">#</a></h2>
+<p>Berichte und Bildschirmfotos können Programmnamen, Pfade und Adressen enthalten. Lesen Sie sie noch einmal und decken Sie Persönliches ab, vor allem bevor Sie sie an eine öffentliche Meldung anhängen.</p>
+<h2 id="was-es-nicht-ist">Was es nicht ist<a class="ancora" href="#was-es-nicht-ist" aria-label="#">#</a></h2>
+<p>LIONVEX 365 ist kein Virenschutz, ersetzt keine Sicherungen Ihrer Dokumente und kann, wie jedes Programm, Fehler enthalten. Wenn Sie ein Sicherheitsproblem finden, schreiben Sie an <a href="mailto:mircomorelli862@gmail.com">mircomorelli862@gmail.com</a>, statt eine öffentliche Meldung zu eröffnen.</p>
+<nav class="vicini"><a class="prima" href="programm.html"><span>Zurück</span>Die Windows-Funktionen</a><a class="dopo" href="probleme.html"><span>Weiter</span>Problemlösung</a></nav>
+</main>
+</div>
+<footer>
+<p><a href="https://github.com/mircolion90/LIONVEX-365-Showcase/issues/new/choose">Problem melden</a> · <a href="mailto:mircomorelli862@gmail.com">Dem Autor schreiben</a> · <a href="https://github.com/mircolion90/LIONVEX-365-Showcase">GitHub</a></p>
+<p>LIONVEX 365 · © 2026 Mirco Morelli. Alle Rechte vorbehalten. Diese Seite verwendet keine Cookies und keine Statistik.</p>
+</footer>
+<script src="cerca.js" defer></script>
+<script src="../manuale.js" defer></script>
+</body>
+</html>

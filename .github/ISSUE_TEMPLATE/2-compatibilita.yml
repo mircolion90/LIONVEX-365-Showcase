@@ -1,0 +1,82 @@
+name: Problema di compatibilità · Compatibility problem
+description: Un componente non viene riconosciuto o è mostrato in modo sbagliato. · A component is not recognised or is shown incorrectly.
+title: "[Compatibilità] "
+labels: ["compatibilità"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **Questa segnalazione sarà pubblica.** Non inserire dati personali, password, indirizzi IP o numeri di serie, e non allegare registri o rapporti con informazioni riservate.
+        >
+        > **This issue will be public.** Do not include personal data, passwords, IP addresses or serial numbers, and do not attach logs or reports containing confidential information.
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di LIONVEX 365 · LIONVEX 365 version
+      description: In basso a destra nella finestra. · Bottom right of the window.
+      placeholder: 5.8.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versione di Windows · Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: dropdown
+    id: componente
+    attributes:
+      label: Componente · Component
+      multiple: true
+      options:
+        - Processore · Processor
+        - Scheda grafica · Graphics card
+        - Scheda madre · Motherboard
+        - Memoria · Memory
+        - Disco · Drive
+        - Ventole o sensori · Fans or sensors
+        - Batteria · Battery
+        - Rete · Network
+        - Altro · Other
+    validations:
+      required: true
+  - type: input
+    id: modello
+    attributes:
+      label: Marca e modello · Make and model
+      description: Solo il modello, senza il numero di serie. · Model only, without the serial number.
+      placeholder: ASUS PRIME B450M-A
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo di computer · Type of computer
+      options:
+        - Fisso · Desktop
+        - Portatile · Laptop
+        - Mini PC
+        - Tutto in uno · All-in-one
+        - Macchina virtuale · Virtual machine
+    validations:
+      required: true
+  - type: textarea
+    id: mostrato
+    attributes:
+      label: Che cosa mostra il programma e che cosa dovrebbe mostrare · What the program shows and what it should show
+    validations:
+      required: true
+  - type: textarea
+    id: ventole
+    attributes:
+      label: Solo per le ventole · Fans only
+      description: Che cosa dice la pagina «Ventole»? PawnIO è installato? · What does the “Fans” page say? Is PawnIO installed?
+  - type: checkboxes
+    id: riservatezza
+    attributes:
+      label: Riservatezza · Privacy
+      options:
+        - label: Ho controllato testo e immagini. Non contengono dati personali, password o registri con informazioni riservate. · I have checked text and images. They contain no personal data, passwords or logs with confidential information.
+          required: true

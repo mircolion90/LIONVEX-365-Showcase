@@ -1,0 +1,40 @@
+name: Suggerimento · Feature suggestion
+description: Un'idea per una funzione nuova o per migliorarne una. · An idea for a new feature or to improve an existing one.
+title: "[Idea] "
+labels: ["suggerimento"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **Questa segnalazione sarà pubblica.** Non inserire dati personali, password, indirizzi IP o numeri di serie, e non allegare registri o rapporti con informazioni riservate.
+        >
+        > **This issue will be public.** Do not include personal data, passwords, IP addresses or serial numbers, and do not attach logs or reports containing confidential information.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Che cosa vorresti riuscire a fare · What you would like to be able to do
+      description: Il bisogno, prima della soluzione. · The need, before the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Come lo immagini · How you imagine it
+    validations:
+      required: true
+  - type: textarea
+    id: oggi
+    attributes:
+      label: Come fai oggi · How you do it today
+  - type: markdown
+    attributes:
+      value: |
+        Le idee vengono lette tutte; non tutte verranno realizzate. · Every idea is read; not every idea will be implemented.
+  - type: checkboxes
+    id: riservatezza
+    attributes:
+      label: Riservatezza · Privacy
+      options:
+        - label: Ho controllato testo e immagini. Non contengono dati personali, password o registri con informazioni riservate. · I have checked text and images. They contain no personal data, passwords or logs with confidential information.
+          required: true

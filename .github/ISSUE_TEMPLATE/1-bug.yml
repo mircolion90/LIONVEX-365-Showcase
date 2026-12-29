@@ -1,0 +1,74 @@
+name: Segnalazione bug · Bug report
+description: Qualcosa non funziona come dovrebbe. · Something does not work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **Questa segnalazione sarà pubblica.** Non inserire dati personali, password, indirizzi IP o numeri di serie, e non allegare registri o rapporti con informazioni riservate.
+        >
+        > **This issue will be public.** Do not include personal data, passwords, IP addresses or serial numbers, and do not attach logs or reports containing confidential information.
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di LIONVEX 365 · LIONVEX 365 version
+      description: In basso a destra nella finestra. · Bottom right of the window.
+      placeholder: 5.8.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versione di Windows · Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: pagina
+    attributes:
+      label: Pagina o modulo · Page or module
+      placeholder: Digital Twin, Pulizia disco, Backup…
+    validations:
+      required: true
+  - type: textarea
+    id: successo
+    attributes:
+      label: Che cosa è successo · What happened
+      description: Se compare un messaggio, copialo senza nomi e percorsi personali. · If there is a message, copy it without personal names and paths.
+    validations:
+      required: true
+  - type: textarea
+    id: atteso
+    attributes:
+      label: Che cosa ti aspettavi · What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: passi
+    attributes:
+      label: Come si ripete · How to reproduce it
+      placeholder: |
+        1. Apro…
+        2. Premo…
+        3. Compare…
+    validations:
+      required: true
+  - type: dropdown
+    id: frequenza
+    attributes:
+      label: Quanto spesso capita · How often it happens
+      options:
+        - Sempre · Always
+        - A volte · Sometimes
+        - Una volta sola · Only once
+    validations:
+      required: true
+  - type: checkboxes
+    id: riservatezza
+    attributes:
+      label: Riservatezza · Privacy
+      options:
+        - label: Ho controllato testo e immagini. Non contengono dati personali, password o registri con informazioni riservate. · I have checked text and images. They contain no personal data, passwords or logs with confidential information.
+          required: true

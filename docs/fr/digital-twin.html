@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Twin · LIONVEX 365</title>
+<meta name="description" content="Utiliser le jumeau numérique 3D du PC : commandes, dix modes, fidélité du modèle et ventilateurs.">
+<meta name="author" content="Mirco Morelli">
+<meta name="theme-color" content="#07110d">
+<link rel="canonical" href="https://mircolion90.github.io/LIONVEX-365-Showcase/fr/digital-twin.html">
+<link rel="alternate" hreflang="it" href="https://mircolion90.github.io/LIONVEX-365-Showcase/it/digital-twin.html">
+<link rel="alternate" hreflang="en" href="https://mircolion90.github.io/LIONVEX-365-Showcase/en/digital-twin.html">
+<link rel="alternate" hreflang="es" href="https://mircolion90.github.io/LIONVEX-365-Showcase/es/digital-twin.html">
+<link rel="alternate" hreflang="fr" href="https://mircolion90.github.io/LIONVEX-365-Showcase/fr/digital-twin.html">
+<link rel="alternate" hreflang="de" href="https://mircolion90.github.io/LIONVEX-365-Showcase/de/digital-twin.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LIONVEX 365">
+<meta property="og:title" content="Digital Twin · LIONVEX 365">
+<meta property="og:description" content="Utiliser le jumeau numérique 3D du PC : commandes, dix modes, fidélité du modèle et ventilateurs.">
+<meta property="og:image" content="https://mircolion90.github.io/LIONVEX-365-Showcase/img/anteprima-social.png">
+<meta property="og:url" content="https://mircolion90.github.io/LIONVEX-365-Showcase/fr/digital-twin.html">
+<link rel="icon" href="../img/icona-64.png">
+<link rel="stylesheet" href="../stile.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Aller au contenu</a>
+<header class="testata">
+<a class="marchio" href="index.html"><img src="../img/lionvex365.svg" width="128" height="58" alt="LIONVEX 365"></a>
+<div class="cerca"><input id="cerca" type="search" placeholder="Rechercher dans le manuel" aria-label="Rechercher dans le manuel" autocomplete="off" data-nulla="Aucun résultat"><div id="esiti" hidden></div></div>
+<label class="lingua"><span>Langue</span><select id="lingua"><option value="../it/digital-twin.html">Italiano</option><option value="../en/digital-twin.html">English</option><option value="../es/digital-twin.html">Español</option><option value="../fr/digital-twin.html" selected>Français</option><option value="../de/digital-twin.html">Deutsch</option></select></label>
+</header>
+<div class="corpo">
+<details class="menu" open><summary>Sommaire</summary><nav aria-label="Sommaire"><ul><li><a href="index.html">Manuel</a></li><li><a href="installation.html">Installation et premiers pas</a></li><li><a href="digital-twin.html" aria-current="page">Digital Twin</a></li><li><a href="modules.html">Les autres modules 3D</a></li><li><a href="programme.html">Les fonctions pour Windows</a></li><li><a href="securite.html">Sécurité et confidentialité</a></li><li><a href="depannage.html">Résolution des problèmes</a></li><li><a href="questions.html">Questions fréquentes</a></li><li><a href="video.html">Vidéo</a></li></ul></nav></details>
+<main id="contenuto">
+<p class="sopra">LIONVEX 365 · Version 5.8.0</p>
+<h1>Digital Twin</h1>
+<p class="bozza">Traduction préliminaire, en attente de relecture par un locuteur natif.</p>
+<details class="indice"><summary>Sur cette page</summary><ul><li><a href="#se-deplacer">Se déplacer</a></li><li><a href="#lire-les-valeurs">Lire les valeurs</a></li><li><a href="#les-dix-modes">Les dix modes</a></li><li><a href="#ventole">Commander les ventilateurs</a></li><li><a href="#fidelite-du-modele">Fidélité du modèle</a></li><li><a href="#si-le-mouvement-est-saccade">Si le mouvement est saccadé</a></li></ul></details>
+<p>Digital Twin reconstruit votre ordinateur en 3D avec les composants que Windows reconnaît. Il se trouve dans le menu, groupe « Le PC en 3D ». Il démarre à l'ouverture de la page et se ferme quand vous la quittez.</p>
+<figure><a href="../img/fr/laboratorio.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/laboratorio.webp" width="1600" height="900" alt="Hardware Lab, le mode de départ" loading="lazy"></a><figcaption>Hardware Lab, le mode de départ</figcaption></figure>
+<h2 id="se-deplacer">Se déplacer<a class="ancora" href="#se-deplacer" aria-label="#">#</a></h2>
+<div class="tabella"><table><thead><tr><th scope="col">Geste</th><th scope="col">Effet</th></tr></thead><tbody><tr><td>Glisser, ou flèches</td><td>Tourner</td></tr><tr><td>Molette, ou <kbd>+</kbd> et <kbd>−</kbd></td><td>Agrandir</td></tr><tr><td>Glisser avec le bouton droit</td><td>Déplacer</td></tr><tr><td>Double-clic, ou <kbd>Début</kbd></td><td>Revenir au cadrage de départ</td></tr><tr><td>Clic sur une pièce</td><td>L'isole et affiche ses valeurs</td></tr><tr><td><kbd>E</kbd></td><td>Vue éclatée</td></tr><tr><td><kbd>C</kbd></td><td>Cinéma : la caméra bouge toute seule</td></tr><tr><td><kbd>F11</kbd></td><td>Plein écran ; <kbd>Échap</kbd> pour quitter</td></tr></tbody></table></div>
+<p>En bas, choisissez comment voir le boîtier : <strong>Fermé</strong>, <strong>Transparent</strong> ou <strong>Ouvert</strong>. « Étiquettes » affiche ou masque les valeurs sur les pièces.</p>
+<figure><a href="../img/fr/esplosa.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/esplosa.webp" width="1600" height="900" alt="La vue éclatée sépare les composants" loading="lazy"></a><figcaption>La vue éclatée sépare les composants</figcaption></figure>
+<figure><a href="../img/fr/pezzo.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/pezzo.webp" width="1600" height="900" alt="Un clic isole un composant, ici le processeur" loading="lazy"></a><figcaption>Un clic isole un composant, ici le processeur</figcaption></figure>
+<h2 id="lire-les-valeurs">Lire les valeurs<a class="ancora" href="#lire-les-valeurs" aria-label="#">#</a></h2>
+<p>Le signe à côté d'une valeur indique sa solidité :</p>
+<ul><li><strong>Plein : mesuré.</strong> L'ordinateur l'a fournie à cet instant.</li><li><strong>À moitié : estimé.</strong> Elle vient d'un calcul ou de la fiche technique du composant.</li><li><strong>Vide : illustratif.</strong> Elle aide à comprendre ; ce n'est pas une mesure.</li></ul>
+<p>« Non disponible » signifie que votre PC ne fournit pas cette donnée. En bas du panneau, « Comment lire les données » explique le mode ouvert.</p>
+<h2 id="les-dix-modes">Les dix modes<a class="ancora" href="#les-dix-modes" aria-label="#">#</a></h2>
+<h3 id="hardware-lab">Hardware Lab<a class="ancora" href="#hardware-lab" aria-label="#">#</a></h3>
+<p>Le travail du processeur, des cœurs, de la mémoire, des disques et du réseau. C'est le point de départ.</p>
+<h3 id="power-flow">Power Flow<a class="ancora" href="#power-flow" aria-label="#">#</a></h3>
+<p>Le trajet de l'énergie, de la prise aux composants. Les watts du processeur et de la partie graphique sont mesurés, quand le PC les communique. Ceux de la mémoire et des disques sont estimés.</p>
+<figure><a href="../img/fr/power.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/power.webp" width="1600" height="900" alt="Power Flow" loading="lazy"></a><figcaption>Power Flow</figcaption></figure>
+<h3 id="data-flow">Data Flow<a class="ancora" href="#data-flow" aria-label="#">#</a></h3>
+<p>Les données qui circulent entre disques, mémoire, processeur et réseau. Plus il y a de points en mouvement, plus il y a de trafic.</p>
+<figure><a href="../img/fr/data.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/data.webp" width="1600" height="900" alt="Data Flow" loading="lazy"></a><figcaption>Data Flow</figcaption></figure>
+<h3 id="airflow">AirFlow<a class="ancora" href="#airflow" aria-label="#">#</a></h3>
+<p>Par où l'air entre et par où il sort. Le trajet est illustratif ; la chaleur à évacuer est celle du processeur.</p>
+<figure><a href="../img/fr/aria.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/aria.webp" width="1600" height="900" alt="AirFlow" loading="lazy"></a><figcaption>AirFlow</figcaption></figure>
+<h3 id="thermal-vision">Thermal Vision<a class="ancora" href="#thermal-vision" aria-label="#">#</a></h3>
+<p>La chaleur produite par chaque pièce. Le gris indique une valeur inconnue, pas une pièce froide. Une température n'apparaît que si le capteur est crédible : beaucoup de PC en déclarent une fixe, et le programme l'écarte.</p>
+<figure><a href="../img/fr/calore.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/calore.webp" width="1600" height="900" alt="Thermal Vision" loading="lazy"></a><figcaption>Thermal Vision</figcaption></figure>
+<h3 id="cyber-radar">Cyber Radar<a class="ancora" href="#cyber-radar" aria-label="#">#</a></h3>
+<p>Les connexions ouvertes en ce moment : vers Internet, dans le réseau domestique et à l'intérieur du PC. Choisissez un programme pour voir les siennes. « Masquer les adresses » les cache, utile avant une capture. Le radar montre les connexions ; il ne juge pas si elles sont dangereuses.</p>
+<figure><a href="../img/fr/radar.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/radar.webp" width="1600" height="900" alt="Cyber Radar, avec des connexions d'exemple et les adresses masquées" loading="lazy"></a><figcaption>Cyber Radar, avec des connexions d'exemple et les adresses masquées</figcaption></figure>
+<h3 id="disk-vision">Disk Vision<a class="ancora" href="#disk-vision" aria-label="#">#</a></h3>
+<p>L'espace occupé sur chaque disque. L'analyse par dossiers ne démarre que si vous la demandez. Les dossiers protégés par Windows sont signalés comme non lus.</p>
+<figure><a href="../img/fr/disco.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/disco.webp" width="1600" height="900" alt="Disk Vision" loading="lazy"></a><figcaption>Disk Vision</figcaption></figure>
+<h3 id="boot-replay">Boot Replay<a class="ancora" href="#boot-replay" aria-label="#">#</a></h3>
+<p>Le dernier démarrage de Windows, reconstruit à partir du journal système. Lancez la lecture, ou faites glisser la barre, et regardez dans quel ordre les pièces se réveillent.</p>
+<figure><a href="../img/fr/avvio.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/avvio.webp" width="1600" height="900" alt="Boot Replay" loading="lazy"></a><figcaption>Boot Replay</figcaption></figure>
+<h3 id="time-machine">Time Machine<a class="ancora" href="#time-machine" aria-label="#">#</a></h3>
+<p>Le PC tel qu'il était à un moment passé. Faites glisser la barre : modèle et valeurs reviennent à cet instant. Il n'enregistre que pendant que le module est ouvert et conserve 14 jours au maximum.</p>
+<figure><a href="../img/fr/tempo.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/tempo.webp" width="1600" height="900" alt="Time Machine" loading="lazy"></a><figcaption>Time Machine</figcaption></figure>
+<h3 id="ventilateurs">Ventilateurs<a class="ancora" href="#ventilateurs" aria-label="#">#</a></h3>
+<p>Vitesse et commande des ventilateurs, expliquées ci-dessous.</p>
+<h2 id="ventole">Commander les ventilateurs<a class="ancora" href="#ventole" aria-label="#">#</a></h2>
+<figure><a href="../img/fr/ventole.webp" title="Ouvrir l’image en taille réelle"><img src="../img/fr/ventole.webp" width="1600" height="900" alt="La page Ventilateurs en mode démonstration" loading="lazy"></a><figcaption>La page Ventilateurs en mode démonstration</figcaption></figure>
+<p>À l'ouverture, la page est en <strong>démonstration</strong> : les touches <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd> et « AUTO » font tourner le ventilateur du modèle, pas le vrai, et l'écran le dit. Le bruit n'est jamais imité par les haut-parleurs.</p>
+<p>Pour utiliser les vrais ventilateurs, il faut un PC qui le permette et un pilote facultatif, <a href="https://github.com/namazso/PawnIO" rel="noopener">PawnIO</a>, d'un autre auteur.</p>
+<ol><li>Appuyez sur le bouton qui <strong>télécharge et installe le pilote</strong>. Le fichier vient du site de son auteur et il est contrôlé avant utilisation. Un point de restauration est créé d'abord.</li><li>Appuyez sur <strong>Activer les ventilateurs de ce PC</strong> et validez la demande de Windows. Le programme montre ce qu'il a trouvé.</li><li>Pour chaque ventilateur, appuyez sur <strong>Confirmer : tester ce ventilateur</strong>. Pendant environ 25 secondes, sa vitesse changera réellement, tandis que le programme contrôle les tours et la température. Faites-le quand l'ordinateur est au repos.</li><li>Indiquez à quel ventilateur du modèle il correspond. À partir de là, les touches le commandent.</li></ol>
+<p><strong>Les protections.</strong> Jamais en dessous de 30 %. Si les tours ou la température manquent, en cas d'erreur, si le PC se met en veille ou si vous fermez le programme, le ventilateur revient sous le contrôle du micrologiciel.</p>
+<p class="nota">Sur beaucoup de portables et de PC de marque, les ventilateurs ne sont pas accessibles. Dans ce cas, la page l'indique et reste en démonstration. Certains jeux en ligne pourraient ne pas accepter un pilote de ce type : vous pouvez le retirer depuis la même page.</p>
+<h2 id="fidelite-du-modele">Fidélité du modèle<a class="ancora" href="#fidelite-du-modele" aria-label="#">#</a></h2>
+<p>Chaque pièce déclare son niveau : <strong>modèle exact</strong>, <strong>représentatif</strong> ou <strong>schéma générique</strong>. Windows ne communique pas les dissipateurs, ventilateurs et alimentations ordinaires : vous pouvez les indiquer dans « Compléter votre PC », et ils resteront signalés comme indiqués par vous.</p>
+<h2 id="si-le-mouvement-est-saccade">Si le mouvement est saccadé<a class="ancora" href="#si-le-mouvement-est-saccade" aria-label="#">#</a></h2>
+<p>En haut, choisissez la qualité : <strong>Légère</strong>, <strong>Standard</strong> ou <strong>Ultra</strong>. Avec <strong>Auto</strong>, c'est le programme qui décide, et il la baisse de lui-même quand le PC ne suit plus.</p>
+<nav class="vicini"><a class="prima" href="installation.html"><span>Précédent</span>Installation et premiers pas</a><a class="dopo" href="modules.html"><span>Suivant</span>Les autres modules 3D</a></nav>
+</main>
+</div>
+<footer>
+<p><a href="https://github.com/mircolion90/LIONVEX-365-Showcase/issues/new/choose">Signaler un problème</a> · <a href="mailto:mircomorelli862@gmail.com">Écrire à l’auteur</a> · <a href="https://github.com/mircolion90/LIONVEX-365-Showcase">GitHub</a></p>
+<p>LIONVEX 365 · © 2026 Mirco Morelli. Tous droits réservés. Cette page n’utilise ni cookies ni statistiques.</p>
+</footer>
+<script src="cerca.js" defer></script>
+<script src="../manuale.js" defer></script>
+</body>
+</html>

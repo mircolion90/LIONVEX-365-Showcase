@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Manuale e risoluzione dei problemi · Manual and troubleshooting
+    url: https://mircolion90.github.io/LIONVEX-365-Showcase/
+    about: Le risposte ai problemi più comuni, prima di aprire una segnalazione. · Answers to common problems, before opening an issue.
+  - name: Sicurezza e domande riservate · Security and private questions
+    url: https://github.com/mircolion90/LIONVEX-365-Showcase/blob/main/SUPPORT.md
+    about: Da inviare per email, non in pubblico. · To be sent by email, not in public.

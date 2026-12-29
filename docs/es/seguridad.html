@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seguridad y privacidad · LIONVEX 365</title>
+<meta name="description" content="Qué datos lee LIONVEX 365, dónde los guarda, cuándo usa la red y cómo protege el ordenador.">
+<meta name="author" content="Mirco Morelli">
+<meta name="theme-color" content="#07110d">
+<link rel="canonical" href="https://mircolion90.github.io/LIONVEX-365-Showcase/es/seguridad.html">
+<link rel="alternate" hreflang="it" href="https://mircolion90.github.io/LIONVEX-365-Showcase/it/sicurezza.html">
+<link rel="alternate" hreflang="en" href="https://mircolion90.github.io/LIONVEX-365-Showcase/en/security.html">
+<link rel="alternate" hreflang="es" href="https://mircolion90.github.io/LIONVEX-365-Showcase/es/seguridad.html">
+<link rel="alternate" hreflang="fr" href="https://mircolion90.github.io/LIONVEX-365-Showcase/fr/securite.html">
+<link rel="alternate" hreflang="de" href="https://mircolion90.github.io/LIONVEX-365-Showcase/de/sicherheit.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LIONVEX 365">
+<meta property="og:title" content="Seguridad y privacidad · LIONVEX 365">
+<meta property="og:description" content="Qué datos lee LIONVEX 365, dónde los guarda, cuándo usa la red y cómo protege el ordenador.">
+<meta property="og:image" content="https://mircolion90.github.io/LIONVEX-365-Showcase/img/anteprima-social.png">
+<meta property="og:url" content="https://mircolion90.github.io/LIONVEX-365-Showcase/es/seguridad.html">
+<link rel="icon" href="../img/icona-64.png">
+<link rel="stylesheet" href="../stile.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Ir al contenido</a>
+<header class="testata">
+<a class="marchio" href="index.html"><img src="../img/lionvex365.svg" width="128" height="58" alt="LIONVEX 365"></a>
+<div class="cerca"><input id="cerca" type="search" placeholder="Buscar en el manual" aria-label="Buscar en el manual" autocomplete="off" data-nulla="Sin resultados"><div id="esiti" hidden></div></div>
+<label class="lingua"><span>Idioma</span><select id="lingua"><option value="../it/sicurezza.html">Italiano</option><option value="../en/security.html">English</option><option value="../es/seguridad.html" selected>Español</option><option value="../fr/securite.html">Français</option><option value="../de/sicherheit.html">Deutsch</option></select></label>
+</header>
+<div class="corpo">
+<details class="menu" open><summary>Índice</summary><nav aria-label="Índice"><ul><li><a href="index.html">Manual</a></li><li><a href="instalacion.html">Instalación y primeros pasos</a></li><li><a href="digital-twin.html">Digital Twin</a></li><li><a href="modulos.html">Los otros módulos 3D</a></li><li><a href="programa.html">Las funciones para Windows</a></li><li><a href="seguridad.html" aria-current="page">Seguridad y privacidad</a></li><li><a href="problemas.html">Solución de problemas</a></li><li><a href="preguntas.html">Preguntas frecuentes</a></li><li><a href="video.html">Vídeo</a></li></ul></nav></details>
+<main id="contenuto">
+<p class="sopra">LIONVEX 365 · Versión 5.8.0</p>
+<h1>Seguridad y privacidad</h1>
+<p class="bozza">Traducción preliminar, pendiente de revisión por un hablante nativo.</p>
+<details class="indice"><summary>En esta página</summary><ul><li><a href="#en-resumen">En resumen</a></li><li><a href="#que-lee">Qué lee</a></li><li><a href="#donde-estan-los-datos">Dónde están los datos</a></li><li><a href="#cuando-usa-la-red">Cuándo usa la red</a></li><li><a href="#permisos-de-administrador">Permisos de administrador</a></li><li><a href="#el-controlador-de-los-ventiladores">El controlador de los ventiladores</a></li><li><a href="#antes-de-compartir-algo">Antes de compartir algo</a></li><li><a href="#que-no-es">Qué no es</a></li></ul></details>
+<h2 id="en-resumen">En resumen<a class="ancora" href="#en-resumen" aria-label="#">#</a></h2>
+<ul><li>Sin telemetría, sin cuenta, sin servidores de LIONVEX 365.</li><li>La primera vez arranca sin conexión.</li><li>Cada cambio pasa por una vista previa y una confirmación.</li><li>Defender, el cortafuegos y los servicios de Windows quedan como están.</li></ul>
+<h2 id="que-lee">Qué lee<a class="ancora" href="#que-lee" aria-label="#">#</a></h2>
+<p>Componentes, carga, sensores, registro de Windows, programas instalados, espacio en los discos, estado de la red. Sirve para mostrarte el PC, y se queda en el PC. Los módulos 3D no leen números de serie.</p>
+<h2 id="donde-estan-los-datos">Dónde están los datos<a class="ancora" href="#donde-estan-los-datos" aria-label="#">#</a></h2>
+<div class="tabella"><table><thead><tr><th scope="col">Contenido</th><th scope="col">Carpeta</th></tr></thead><tbody><tr><td>Configuración y registros</td><td><code>%LOCALAPPDATA%\LionSystemConsole</code></td></tr><tr><td>Datos de los módulos 3D</td><td><code>%LOCALAPPDATA%\LionSystemConsole\moduli</code></td></tr><tr><td>Copias de seguridad</td><td><code>Documentos\LionSystemConsole-V5-Backups</code></td></tr><tr><td>Informes</td><td><code>Documentos\LionSystemConsole-Reports</code></td></tr></tbody></table></div>
+<p>«Lion System Console» es el nombre técnico original, que se mantiene en las carpetas por compatibilidad.</p>
+<h2 id="cuando-usa-la-red">Cuándo usa la red<a class="ancora" href="#cuando-usa-la-red" aria-label="#">#</a></h2>
+<p>Solo si sales del modo sin conexión y aceptas la función concreta. Antes de dar el consentimiento lees el destino, quién lo gestiona y qué datos recibe. El registro de «Red y modo» enumera las peticiones recientes. Por ejemplo, la búsqueda de controladores pasa por Windows Update, así que Microsoft recibe la lista de dispositivos, como en cualquier búsqueda de Windows.</p>
+<p>El mapa de Network Twin busca dispositivos en la red doméstica. También esa búsqueda respeta el modo sin conexión.</p>
+<h2 id="permisos-de-administrador">Permisos de administrador<a class="ancora" href="#permisos-de-administrador" aria-label="#">#</a></h2>
+<p>El uso normal no los necesita. Windows los pide para instalar, crear puntos de restauración, reparar archivos del sistema y para los ventiladores. En la ventana de confirmación debe aparecer LIONVEX 365 o «Windows PowerShell» de Microsoft. Si lees otro nombre, responde No.</p>
+<h2 id="el-controlador-de-los-ventiladores">El controlador de los ventiladores<a class="ancora" href="#el-controlador-de-los-ventiladores" aria-label="#">#</a></h2>
+<p>Es opcional y de otro autor. Un controlador trabaja en un nivel profundo de Windows: instálalo solo si quieres controlar los ventiladores. Se quita desde la página «Ventiladores» o durante la desinstalación.</p>
+<h2 id="antes-de-compartir-algo">Antes de compartir algo<a class="ancora" href="#antes-de-compartir-algo" aria-label="#">#</a></h2>
+<p>Informes y capturas pueden contener nombres de programas, rutas y direcciones. Vuelve a leerlos y tapa lo personal, sobre todo antes de adjuntarlos a un aviso público.</p>
+<h2 id="que-no-es">Qué no es<a class="ancora" href="#que-no-es" aria-label="#">#</a></h2>
+<p>LIONVEX 365 no es un antivirus, no sustituye las copias de tus documentos y, como cualquier programa, puede contener errores. Si encuentras un problema de seguridad escribe a <a href="mailto:mircomorelli862@gmail.com">mircomorelli862@gmail.com</a> en lugar de abrir un aviso público.</p>
+<nav class="vicini"><a class="prima" href="programa.html"><span>Anterior</span>Las funciones para Windows</a><a class="dopo" href="problemas.html"><span>Siguiente</span>Solución de problemas</a></nav>
+</main>
+</div>
+<footer>
+<p><a href="https://github.com/mircolion90/LIONVEX-365-Showcase/issues/new/choose">Avisar de un problema</a> · <a href="mailto:mircomorelli862@gmail.com">Escribir al autor</a> · <a href="https://github.com/mircolion90/LIONVEX-365-Showcase">GitHub</a></p>
+<p>LIONVEX 365 · © 2026 Mirco Morelli. Todos los derechos reservados. Esta página no usa cookies ni estadísticas.</p>
+</footer>
+<script src="cerca.js" defer></script>
+<script src="../manuale.js" defer></script>
+</body>
+</html>
