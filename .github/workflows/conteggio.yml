@@ -1,0 +1,40 @@
+# Ogni ora scrive quante volte è stato scaricato l'installer, secondo GitHub.
+# Il numero va nel ramo «conteggio», che contiene un solo file e un solo commit: la cronologia di «main» non cambia.
+# Il sito ufficiale legge quel file. Nessun dato di chi scarica: GitHub fornisce solo il totale.
+name: Conteggio dei download
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: conteggio
+
+jobs:
+  conta:
+    if: github.repository == 'mircolion90/LIONVEX-365-Showcase'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Legge il totale e aggiorna il ramo «conteggio»
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          n=$(gh api --paginate --slurp "repos/$R/releases?per_page=100" | jq '[.[][] | select(.draft | not) | .assets[] | select(.name | test("^LIONVEX-365-[0-9.]+-Setup\\.exe$")) | .download_count] | add // 0')
+          [[ "$n" =~ ^[0-9]+$ ]] || { echo "Numero inatteso: $n"; exit 1; }
+          dati=$(jq -cn --argjson n "$n" --argjson t "$(date +%s)000" '{scaricati: $n, letto: $t}')
+          albero=$(jq -n --arg c "$dati" '{tree: [{path: "scaricati.json", mode: "100644", type: "blob", content: $c}]}' | gh api "repos/$R/git/trees" --input - --jq .sha)
+          commit=$(jq -n --arg t "$albero" --arg m "Download registrati da GitHub: $n" '{message: $m, tree: $t, parents: []}' | gh api "repos/$R/git/commits" --input - --jq .sha)
+          if gh api "repos/$R/git/ref/heads/conteggio" --silent 2>/dev/null; then
+            gh api -X PATCH "repos/$R/git/refs/heads/conteggio" -f sha="$commit" -F force=true --silent
+          else
+            gh api "repos/$R/git/refs" -f ref=refs/heads/conteggio -f sha="$commit" --silent
+          fi
+          echo "$dati"
