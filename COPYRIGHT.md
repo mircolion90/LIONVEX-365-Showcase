@@ -7,6 +7,8 @@
 Nome, marchio, testi, immagini, modelli 3D, video, musica e manuale contenuti in questo repository appartengono a Mirco Morelli, salvo quanto indicato sotto.
 
 - Il repository è pubblico perché si possa **consultare**. Non è concessa alcuna licenza d'uso, di copia, di modifica o di distribuzione.
+- L'installer della Beta, pubblicato nelle Release, si può installare e usare gratis sui propri PC, alle condizioni scritte in `INSTALLAZIONE.txt`. Non si può vendere, modificare o distribuire da altri siti.
+- Le librerie di terzi usate dal programma conservano le proprie licenze, che queste condizioni non limitano. L'elenco è nella guida installata; i sorgenti di quelle MPL-2.0 e LGPL-2.1 sono in ogni Release, nel file `…-sorgenti-terze-parti.zip`.
 - È consentito condividere il collegamento a questa pagina e ai video, citando l'autore.
 - Per usare immagini o video in articoli, recensioni o altri siti serve un permesso scritto: [mircomorelli862@gmail.com](mailto:mircomorelli862@gmail.com).
 - Restano validi i diritti previsti dalla legge e quelli che i Termini di servizio di GitHub riconoscono agli utenti della piattaforma.
@@ -16,6 +18,8 @@ Nome, marchio, testi, immagini, modelli 3D, video, musica e manuale contenuti in
 The name, logo, texts, images, 3D models, videos, music and manual in this repository belong to Mirco Morelli, except as noted below.
 
 - The repository is public so that it can be **read**. No licence to use, copy, modify or distribute is granted.
+- The Beta installer, published in the Releases, may be installed and used free of charge on your own PCs, under the terms in `INSTALL.en.txt`. It may not be sold, modified or distributed from other websites.
+- The third-party libraries used by the program keep their own licences, which these terms do not limit. The list is in the installed guide; the source code of the MPL-2.0 and LGPL-2.1 ones is in every Release, in the `…-sorgenti-terze-parti.zip` file.
 - You may share the link to this page and to the videos, crediting the author.
 - Using images or videos in articles, reviews or other websites requires written permission: [mircomorelli862@gmail.com](mailto:mircomorelli862@gmail.com).
 - Rights granted by law, and those that the GitHub Terms of Service give to users of the platform, remain unaffected.

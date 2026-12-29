@@ -10,10 +10,12 @@
 
 LIONVEX 365 è un programma per Windows che fa due cose. Ricostruisce in tre dimensioni il computer su cui gira, con i componenti che trova davvero e i valori letti in quel momento. E raccoglie in una sola finestra gli strumenti che di solito stanno sparsi: diagnosi, pulizia, backup, ripristino, driver, rete, privacy.
 
-Lo ha ideato e lo sviluppa **Mirco Morelli**. La versione attuale è la **5.8.0**.
+Lo ha ideato e lo sviluppa **Mirco Morelli**. La versione attuale è la **5.9.0 Beta**, la prima pubblica.
 
 > [!IMPORTANT]
-> Questo repository serve a presentare il programma: contiene immagini, video e documentazione. **Il codice sorgente è privato e l'installer non è ancora distribuito.** Quando lo sarà, il collegamento comparirà qui.
+> Questo repository serve a presentare il programma: contiene immagini, video e documentazione. **Il codice sorgente è privato.**
+>
+> **[Scarica la Beta gratuita](https://lionvex365.pages.dev/it/download/)** oppure vai alle [Release](https://github.com/mircolion90/LIONVEX-365-Showcase/releases). È completa e ancora in prova: può contenere errori. L'installer non ha una firma Authenticode, quindi Windows mostra un avviso: prima di aprirlo confronta l'impronta SHA-256.
 
 [![Guarda il video di presentazione](docs/img/copertina-video.jpg)](https://mircolion90.github.io/LIONVEX-365-Showcase/it/video.html)
 
@@ -180,7 +182,7 @@ Windows non comunica dissipatori, ventole e alimentatori comuni. Il programma no
 ## Limiti attuali
 
 - **Un solo computer reale provato** fino a oggi, un Lenovo ThinkCentre M72e con Core i5-2400. Altre 14 configurazioni sono state simulate. Windows 10, previsto dai requisiti, non è ancora stato provato dal vero.
-- **Sperimentali, provate solo in simulazione:** profilo temporaneo di Gaming Center, installazione dei pacchetti di Update Catalog, Smart VPN.
+- **Sperimentali, provate solo in simulazione:** profilo temporaneo di Gaming Center, installazione dei pacchetti di Update Catalog, limiti di Privacy Center, Smart VPN.
 - **Spente:** installazione dei driver da Driver Doctor, applicazione dei profili di Defender Shield, scrittura di USB Creator, riparazioni di USB Rescue. Le pagine analizzano e spiegano, ma non eseguono.
 - **VPN gratuita:** usa i server pubblici di VPN Gate, gestiti da volontari che registrano le connessioni. Non serve a restare anonimi.
 - **Installer senza firma Authenticode:** Windows SmartScreen mostra un avviso.
@@ -196,16 +198,16 @@ Nessuna data promessa: una funzione arriva quando è stata provata davvero.
 1. Collaudi su altri computer reali, compresi portatili, Windows 10 e schede grafiche dedicate.
 2. Completamento delle funzioni sperimentali o spente, una alla volta.
 3. Revisione delle traduzioni con madrelingua.
-4. Condizioni d'uso, informativa e firma dell'installer.
-5. Prima distribuzione pubblica.
+4. Firma digitale dell'installer.
+5. Prima versione stabile.
 
 ## Domande frequenti
 
-<details><summary><b>Si può già scaricare?</b></summary><br>Non ancora. Chi trova altrove un installer con questo nome non lo apra: non viene da qui.</details>
+<details><summary><b>Si può già scaricare?</b></summary><br>Sì, è una Beta gratuita: dalla <a href="https://lionvex365.pages.dev/it/download/">pagina Download</a> o dalle <a href="https://github.com/mircolion90/LIONVEX-365-Showcase/releases">Release</a> di questo repository. Un installer trovato altrove non viene dall'autore: non aprirlo.</details>
 
 <details><summary><b>È open source?</b></summary><br>No. Il codice è privato e tutti i diritti sono riservati. Questo repository contiene solo la presentazione.</details>
 
-<details><summary><b>Quanto costerà?</b></summary><br>Non è ancora stato deciso.</details>
+<details><summary><b>Quanto costerà?</b></summary><br>La Beta è gratuita, per intero e senza scadenza. Per il futuro sono previste più edizioni: contenuti e prezzi non sono decisi.</details>
 
 <details><summary><b>Le immagini e i video sono veri?</b></summary><br>Sì. Le riprese sono della versione 5.8.0, registrate un fotogramma alla volta per avere un movimento regolare anche su un processore del 2011. Dove servivano dati che non è giusto mostrare, come connessioni, rete di casa o cronologia dei problemi, sono stati usati dati d'esempio, indicati nelle didascalie. La velocità dal vivo dipende dal computer.</details>
 

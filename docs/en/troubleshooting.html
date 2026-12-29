@@ -32,12 +32,12 @@
 <div class="corpo">
 <details class="menu" open><summary>Contents</summary><nav aria-label="Contents"><ul><li><a href="index.html">Manual</a></li><li><a href="installation.html">Installation and first steps</a></li><li><a href="digital-twin.html">Digital Twin</a></li><li><a href="modules.html">The other 3D modules</a></li><li><a href="program.html">The Windows features</a></li><li><a href="security.html">Security and privacy</a></li><li><a href="troubleshooting.html" aria-current="page">Troubleshooting</a></li><li><a href="faq.html">Frequently asked questions</a></li><li><a href="video.html">Video</a></li></ul></nav></details>
 <main id="contenuto">
-<p class="sopra">LIONVEX 365 · Version 5.8.0</p>
+<p class="sopra">LIONVEX 365 · Version 5.9.0 Beta</p>
 <h1>Troubleshooting</h1>
 
 <details class="indice"><summary>On this page</summary><ul><li><a href="#windows-blocks-the-installer">Windows blocks the installer</a></li><li><a href="#a-3d-module-does-not-open">A 3D module does not open</a></li><li><a href="#the-3d-scene-is-jerky">The 3D scene is jerky</a></li><li><a href="#a-component-is-missing-or-wrong">A component is missing or wrong</a></li><li><a href="#there-are-no-temperatures">There are no temperatures</a></li><li><a href="#the-fans-cannot-be-controlled">The fans cannot be controlled</a></li><li><a href="#a-feature-says-you-are-offline">A feature says you are offline</a></li><li><a href="#i-changed-something-and-want-to-go-back">I changed something and want to go back</a></li><li><a href="#the-pc-became-slow-with-the-program-open">The PC became slow with the program open</a></li><li><a href="#how-to-write-a-good-report">How to write a good report</a></li></ul></details>
 <h2 id="windows-blocks-the-installer">Windows blocks the installer<a class="ancora" href="#windows-blocks-the-installer" aria-label="#">#</a></h2>
-<p>SmartScreen warns when a program has no commercial signature or is not widespread. Check that the file comes from the official source. If you are not sure, do not open it.</p>
+<p>The installer has no Authenticode digital signature, so SmartScreen may stop it and show an unknown publisher. Check that the file comes from the official source and that the SHA-256 checksum is the published one. If it is the same, choose “More info” and then “Run anyway”. If something does not match, do not open it.</p>
 <h2 id="a-3d-module-does-not-open">A 3D module does not open<a class="ancora" href="#a-3d-module-does-not-open" aria-label="#">#</a></h2>
 <ol><li>If you see “The module is not open”, press “Reopen the module”.</li><li>Close some programs: with less than 8 GB of memory the modules may struggle.</li><li>Update the graphics driver from the manufacturer's site.</li><li>Restart Windows and try again. If it happens again, open an issue.</li></ol>
 <p>The rest of the program keeps working even if a module stops.</p>

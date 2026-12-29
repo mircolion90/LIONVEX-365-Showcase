@@ -15,7 +15,7 @@ body:
     attributes:
       label: Versione di LIONVEX 365 · LIONVEX 365 version
       description: In basso a destra nella finestra. · Bottom right of the window.
-      placeholder: 5.8.0
+      placeholder: 5.9.0 Beta
     validations:
       required: true
   - type: input

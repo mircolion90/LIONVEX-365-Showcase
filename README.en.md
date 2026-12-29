@@ -10,10 +10,12 @@
 
 LIONVEX 365 is a Windows program that does two things. It rebuilds, in three dimensions, the computer it is running on, using the components it actually finds and the values it reads at that moment. And it brings into one window the tools that are usually scattered around: diagnostics, clean-up, backup, recovery, drivers, network, privacy.
 
-It is designed and developed by **Mirco Morelli**. The current version is **5.8.0**.
+It is designed and developed by **Mirco Morelli**. The current version is **5.9.0 Beta**, the first public one.
 
 > [!IMPORTANT]
-> This repository presents the program: it contains images, videos and documentation. **The source code is private and the installer has not been released yet.** When it is, the link will appear here.
+> This repository presents the program: it contains images, videos and documentation. **The source code is private.**
+>
+> **[Download the free Beta](https://lionvex365.pages.dev/en/download/)** or go to the [Releases](https://github.com/mircolion90/LIONVEX-365-Showcase/releases). It is complete and still being tested: it may contain errors. The installer has no Authenticode signature, so Windows shows a warning: compare the SHA-256 checksum before opening it.
 
 [![Watch the presentation video](docs/img/copertina-video.en.jpg)](https://mircolion90.github.io/LIONVEX-365-Showcase/en/video.html)
 
@@ -182,7 +184,7 @@ Windows does not report ordinary coolers, fans and power supplies. The program d
 ## Current limits
 
 - **Only one real computer tested** so far, a Lenovo ThinkCentre M72e with a Core i5-2400. Another 14 configurations have been simulated. Windows 10, included in the requirements, has not yet been tested for real.
-- **Experimental, tested only in simulation:** the temporary profile in Gaming Center, package installation in Update Catalog, Smart VPN.
+- **Experimental, tested only in simulation:** the temporary profile in Gaming Center, package installation in Update Catalog, Privacy Center limits, Smart VPN.
 - **Switched off:** driver installation from Driver Doctor, applying Defender Shield profiles, writing with USB Creator, repairs in USB Rescue. The pages analyse and explain, but do not act.
 - **Free VPN:** it uses the public VPN Gate servers, run by volunteers who log connections. It does not make you anonymous.
 - **Installer without an Authenticode signature:** Windows SmartScreen shows a warning.
@@ -198,16 +200,16 @@ No promised dates: a feature arrives when it has really been tested.
 1. Testing on other real computers, including laptops, Windows 10 and dedicated graphics cards.
 2. Completing the experimental or switched-off features, one at a time.
 3. Reviewing the translations with native speakers.
-4. Terms of use, privacy notice and installer signature.
-5. First public release.
+4. Digital signature of the installer.
+5. First stable version.
 
 ## FAQ
 
-<details><summary><b>Can I download it already?</b></summary><br>Not yet. If you find an installer with this name elsewhere, do not open it: it does not come from here.</details>
+<details><summary><b>Can I download it already?</b></summary><br>Yes, it is a free Beta: from the <a href="https://lionvex365.pages.dev/en/download/">Download page</a> or from the <a href="https://github.com/mircolion90/LIONVEX-365-Showcase/releases">Releases</a> of this repository. An installer found elsewhere does not come from the author: do not open it.</details>
 
 <details><summary><b>Is it open source?</b></summary><br>No. The code is private and all rights are reserved. This repository contains only the presentation.</details>
 
-<details><summary><b>How much will it cost?</b></summary><br>It has not been decided yet.</details>
+<details><summary><b>How much will it cost?</b></summary><br>The Beta is free, in full and with no expiry. More editions are planned for the future: contents and prices are not decided.</details>
 
 <details><summary><b>Are the pictures and videos real?</b></summary><br>Yes. The footage is of version 5.8.0, recorded one frame at a time to get smooth motion even on a 2011 processor. Where the data should not be shown, such as connections, the home network or the history of problems, sample data was used and the captions say so. Live speed depends on the computer.</details>
 
